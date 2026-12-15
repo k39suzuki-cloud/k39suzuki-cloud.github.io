@@ -11,6 +11,7 @@ description:
 
 ## プレプリント
 
+- Suzuki, T. (2026). "Chern-Simons invariants of statistical 3-manifolds." arXiv preprint. [https://arxiv.org/abs/2612.16806](https://arxiv.org/abs/2612.16806)
 - Suzuki, T. (2026). "Chern-Simons invariants and volumes of representations in Nil, Sol, and Euclidean geometries." arXiv preprint. [https://arxiv.org/abs/2609.21266](https://arxiv.org/abs/2609.21266)
 
 ## 講演・発表
